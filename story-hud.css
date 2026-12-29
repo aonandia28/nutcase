@@ -1,0 +1,7 @@
+/* wizard's table and band: every line of speech in the subtitle style of scene/hud.css. Places stay those of the game (.attable, .maker, band top) */
+body.story:not(.infall) #talk{width:max-content;max-width:min(340px,88vw);padding:9px 44px 12px;border-radius:0;box-shadow:none;background:linear-gradient(90deg,#0000,rgb(10 12 10/.62) 20% 80%,#0000);text-align:center;text-wrap:balance;font:600 23px/1.2 HudA,"Arial Narrow",sans-serif;color:#f1ece0;text-shadow:0 1px 3px #0009}
+body.story #talk[data-who]::before{content:attr(data-who);display:block;font-size:16px;line-height:1.25;color:#f0a25e}
+body.story #talk::after,body.story #talk:not([data-who])::before{content:none}
+body.story #toast{font-family:HudA,"Arial Narrow",sans-serif;font-weight:600}
+@media (max-height:500px){body.attable:not(.infall) #talk{padding:8px 14px 10px;background:rgb(10 12 10/.62)}}
+body.hx #credits{font:600 15px HudA,"Arial Narrow",sans-serif;color:#c9c4b6}

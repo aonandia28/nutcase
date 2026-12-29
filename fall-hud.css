@@ -1,0 +1,2 @@
+/* the fall: his cries as subtitles, same type and shade as #talk in scene/hud.css. Uses HudA from forest-hud.css */
+body.infall #talk{left:50%;right:auto;top:auto;bottom:calc(max(env(safe-area-inset-bottom,0px),16px) + 92px);transform:translateX(-50%);width:max-content;max-width:min(330px,86vw);padding:9px 48px 12px;border-radius:0;box-shadow:none;background:linear-gradient(90deg,#0000,rgb(10 12 10/.62) 22% 78%,#0000);text-align:center;text-wrap:balance;font:600 25px/1.2 HudA,"Arial Narrow",sans-serif;color:#f1ece0;transition:opacity .18s}
